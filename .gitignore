@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+config.json
+pairings.json
+.env
+build/
+dist/
+*.spec

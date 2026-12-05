@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wardogs-vc-bot
+    runtime: docker
+    healthCheckPath: /health
+    envVars:
+      - key: DISCORD_BOT_TOKEN
+        sync: false
+      - key: DEV_GUILD_ID
+        sync: false
+      - key: PAIRINGS_PATH
+        value: /data/pairings.json

@@ -1,0 +1,30 @@
+{
+  "connection_mode": "server",
+  "server_url": "http://127.0.0.1:8765",
+  "pair_token": "",
+  "bot_token": "",
+  "guild_id": "",
+  "user_id": "",
+  "audio_cues": true,
+  "overlay_enabled": true,
+  "overlay_x": 24,
+  "overlay_y": 24,
+  "bindings": [
+    {
+      "id": "example-1",
+      "label": "Command Radio",
+      "keybind": "mouse_x1",
+      "mode": "hold",
+      "channel_id": "",
+      "channel_name": ""
+    },
+    {
+      "id": "example-2",
+      "label": "Squad 1",
+      "keybind": "f9",
+      "mode": "switch",
+      "channel_id": "",
+      "channel_name": ""
+    }
+  ]
+}
