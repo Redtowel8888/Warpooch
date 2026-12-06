@@ -43,6 +43,7 @@ A 100% ToS-compliant **Shared Discord Bot + Windows In-Game Hotkey Client** that
 3. Double-click **`run.bat`** to open the PC Hotkey Client.
 4. Leave **Shared Bot (`/pair`)** selected, keep **Bot Server URL** as `http://127.0.0.1:8765`, paste your **Pairing Token**, and click **Save & Connect**.
 5. Join any voice channel in your Discord server, add a keybind (e.g., `Mouse4` on **Hold & Return (Radio)** to your Command channel), and test it live!
+6. *(Recommended)* In Discord → **User Settings → Notifications → Sounds**, toggle **OFF** **User Join**, **User Leave**, and **User Moved** so rapid squad radio switching doesn't spam Discord's chime.
 
 ---
 

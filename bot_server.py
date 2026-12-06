@@ -523,9 +523,11 @@ def build_discord_bot(
             "**War Dogs VC Switcher — Personal Pairing Ready**\n\n"
             f"**Bot Server URL:** `{public_url}`\n"
             f"**Your Pairing Token:** ||`{record.token}`||\n\n"
-            "1. Open **War Dogs VC Switcher** (`run.bat`) on your PC.\n"
+            "1. Open **War Dogs VC Switcher** (`WarDogsVCSwitcher.exe` or `run.bat`) on your PC.\n"
             "2. Paste the **Bot Server URL** and **Pairing Token** and click **Save & Connect**.\n"
             "3. Join any voice channel and use your in-game keybinds!\n\n"
+            "**Pro Tip (Quiet Radio Switching):** In Discord → **User Settings → Notifications → Sounds**, "
+            "toggle OFF **User Join**, **User Leave**, and **User Moved** so rapid channel switching stays quiet.\n\n"
             "*Keep your pairing token private—it can only move **you** in this server. "
             "Run `/pair` again anytime to rotate it, or `/unpair` to revoke it.*"
         )

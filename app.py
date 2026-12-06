@@ -36,6 +36,7 @@ SETUP_GUIDE_TEXT = """How to connect to the War Dogs Discord Bot:
 3. Copy the Bot Server URL and your Pairing Token into this app, then click "Save & Connect".
 4. Join any voice channel in your server, add your keybinds, and you're live!
    • Tip: Bind Mouse4 / Mouse5 (side thumb buttons), F-keys, Numpad, or combos like Alt+1.
+   • Quiet Switching Tip: In Discord → User Settings → Notifications → Sounds, turn OFF "User Join", "User Leave", and "User Moved" so rapid channel switching stays quiet.
    • Run /unpair in Discord anytime to revoke your token.
 
 === FOR SERVER ADMINS (Running the Bot Server) ===
